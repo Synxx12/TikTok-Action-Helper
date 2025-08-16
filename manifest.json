@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Action Helper",
+  "version": "1.6.0",
+  "description": "Unfollow from the current video, Like & Repost toggles, plus smooth auto-scroll. With logging + CSV export.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.tiktok.com/*"],
+  "icons": {
+    "16": "pngwing.com.png",
+    "32": "pngwing.com.png",
+    "48": "pngwing.com.png",
+    "128": "pngwing.com.png"
+  },
+  "action": {
+    "default_title": "TikTok Action Helper",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "pngwing.com.png",
+      "32": "pngwing.com.png",
+      "48": "pngwing.com.png",
+      "128": "pngwing.com.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
